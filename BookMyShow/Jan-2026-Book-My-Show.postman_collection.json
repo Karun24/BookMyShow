@@ -1,0 +1,195 @@
+{
+  "info": {
+    "_postman_id": "8b30a84c-db8c-4047-b2f4-9301de3dc613",
+    "name": "Jan-2026-Book-My-Show",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "36625529"
+  },
+  "item": [
+    {
+      "name": "register-user",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"userName\": \"rahul_customer\",\n    \"password\": \"Rahul@123\",\n    \"email\": \"rahul.customer@gmail.com\",\n    \"phoneNumber\": 9876543210,\n    \"address\": \"Flat 302, Green Residency\",\n    \"pincode\": 560102,\n    \"city\": \"Bengaluru\",\n    \"country\": \"India\",\n    \"state\": \"Karnataka\",\n    \"userType\": \"CUSTOMER\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/v1/user/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "user",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "register-theater",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"theaterName\": \"INOX Nehru Place\",\n    \"address\": \"Epicuria Mall, Nehru Place\",\n    \"pincode\": 110019,\n    \"city\": \"New Delhi\",\n    \"country\": \"India\",\n    \"state\": \"Delhi\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/v1/theater/register?userId=cf6c1ab2-4cd3-4677-91f6-d9ad48eb36be",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "theater",
+            "register"
+          ],
+          "query": [
+            {
+              "key": "userId",
+              "value": "cf6c1ab2-4cd3-4677-91f6-d9ad48eb36be"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "register-hall",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"hallName\": \"Screen 1\",\n  \"capacity\": 220\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/v1/hall/register?userId=4eaf23c4-df8c-4f7a-8947-231c82ad7155&theaterId=0e5c3851-6fd0-4351-ac23-c107651e9c27",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "hall",
+            "register"
+          ],
+          "query": [
+            {
+              "key": "userId",
+              "value": "4eaf23c4-df8c-4f7a-8947-231c82ad7155"
+            },
+            {
+              "key": "theaterId",
+              "value": "0e5c3851-6fd0-4351-ac23-c107651e9c27"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "register-movie",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"movieName\": \"Animal\",\n  \"movieOwnerUserId\": \"204e6cf5-2774-42a2-8d08-a835b745aa19\",\n  \"launchDate\": \"2023-12-01\",\n  \"movieDurationInHours\": 3.15,\n  \"genre\": \"Action / Crime / Drama\",\n  \"artists\": [\n    \"Ranbir Kapoor\",\n    \"Anil Kapoor\",\n    \"Rashmika Mandanna\",\n    \"Bobby Deol\"\n  ],\n  \"director\": \"Sandeep Reddy Vanga\"\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/v1/movie/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "movie",
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "register-show",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"showName\": \"Morning Show\",\n  \"displayStartTime\": \"2026-01-21T10:00:00\",\n  \"displayEndTime\": \"2026-01-21T13:15:00\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/v1/show/register?movieId=981c74d9-1812-47a7-800f-f4700a00d32e&hallId=b4751930-ea64-4217-8ff9-a4730c185e2c&userId=f12b687b-bf28-4529-8b32-6c7493a26211",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "show",
+            "register"
+          ],
+          "query": [
+            {
+              "key": "movieId",
+              "value": "981c74d9-1812-47a7-800f-f4700a00d32e"
+            },
+            {
+              "key": "hallId",
+              "value": "b4751930-ea64-4217-8ff9-a4730c185e2c"
+            },
+            {
+              "key": "userId",
+              "value": "f12b687b-bf28-4529-8b32-6c7493a26211"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

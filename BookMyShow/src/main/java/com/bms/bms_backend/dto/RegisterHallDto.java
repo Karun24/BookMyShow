@@ -1,0 +1,13 @@
+package com.bms.bms_backend.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class RegisterHallDto {
+    private String hallName;
+    private int capacity;
+}

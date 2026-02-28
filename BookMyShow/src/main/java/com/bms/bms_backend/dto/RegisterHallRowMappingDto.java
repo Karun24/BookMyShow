@@ -1,0 +1,17 @@
+package com.bms.bms_backend.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.util.UUID;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class RegisterHallRowMappingDto {
+    private UUID hallId;
+    private String rowType;
+    private String rowRange;
+    private int seatCount;
+}
